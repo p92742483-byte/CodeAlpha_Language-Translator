@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BhashaSetu | Simple Language Translator</title>
+  <meta name="description" content="A free, simple language translator built for everyday use by farmers, students, and workers. Translate text between English, Hindi, and regional languages.">
+  <link rel="canonical" href="https://bhashasetu.example.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="favicon.svg" alt="BhashaSetu Logo" class="brand-icon">
+        <span>BhashaSetu</span>
+      </a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">
+        Menu
+      </button>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="mainNav">
+          <li><a href="index.html">Translator</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro-box">
+      <h1>Simple Language Translator</h1>
+      <p>Type or tap a phrase below, pick your languages, and press Translate.</p>
+      <p class="internet-note">Note: Translation requires an active internet connection.</p>
+    </section>
+
+    <section class="translator-card" aria-label="Translation Tool">
+      <div class="language-row">
+        <div class="field-group">
+          <label for="sourceLang">From Language</label>
+          <select id="sourceLang">
+            <option value="en" selected>English</option>
+            <option value="hi">Hindi (हिन्दी)</option>
+            <option value="mr">Marathi (मराठी)</option>
+            <option value="ta">Tamil (தமிழ்)</option>
+            <option value="te">Telugu (తెలుగు)</option>
+            <option value="bn">Bengali (বাংলা)</option>
+            <option value="gu">Gujarati (ગુજરાતી)</option>
+            <option value="pa">Punjabi (ਪੰਜਾਬੀ)</option>
+            <option value="es">Spanish (Español)</option>
+            <option value="fr">French (Français)</option>
+          </select>
+        </div>
+
+        <button type="button" class="btn-swap" id="swapBtn" title="Switch languages">
+          Swap
+        </button>
+
+        <div class="field-group">
+          <label for="targetLang">To Language</label>
+          <select id="targetLang">
+            <option value="hi" selected>Hindi (हिन्दी)</option>
+            <option value="en">English</option>
+            <option value="mr">Marathi (मराठी)</option>
+            <option value="ta">Tamil (தமிழ்)</option>
+            <option value="te">Telugu (తెలుగు)</option>
+            <option value="bn">Bengali (বাংলা)</option>
+            <option value="gu">Gujarati (ગુજરાતી)</option>
+            <option value="pa">Punjabi (ਪੰਜਾਬੀ)</option>
+            <option value="es">Spanish (Español)</option>
+            <option value="fr">French (Français)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="sourceText">Your Text</label>
+        <textarea id="sourceText" placeholder="Type your sentence here..."></textarea>
+      </div>
+
+      <div class="action-row">
+        <button type="button" class="btn btn-primary" id="translateBtn">Translate</button>
+      </div>
+
+      <div id="statusMessage" class="status-message" role="alert" aria-live="polite"></div>
+
+      <div class="result-header">
+        <label for="translatedOutput">Translated Result</label>
+        <button type="button" class="btn btn-secondary" id="copyBtn">Copy Result</button>
+      </div>
+      <div id="translatedOutput" class="result-box" aria-live="polite"></div>
+    </section>
+
+    <section class="examples-section" aria-label="Example Phrases">
+      <h2>Example Phrases</h2>
+      <p>Tap any phrase below to fill the box and translate it quickly:</p>
+      <div class="examples-grid">
+        <button type="button" class="example-btn" data-phrase="How much does this cost?">How much does this cost?</button>
+        <button type="button" class="example-btn" data-phrase="Where is the nearest market?">Where is the nearest market?</button>
+        <button type="button" class="example-btn" data-phrase="What is the weather forecast today?">What is the weather forecast today?</button>
+        <button type="button" class="example-btn" data-phrase="I need water for my crops.">I need water for my crops.</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 BhashaSetu (bhashasetu.example.com). Free community tool.</p>
+      <ul class="footer-links">
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        <li><a href="refund.html">Refund Policy</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
